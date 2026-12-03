@@ -19,6 +19,14 @@
       "subtitle": "",
       "versions": [
         {
+          "version": "11.14",
+          "buildVersion": "197",
+          "date": "2026-12-03T06:17:00+00:00",
+          "downloadURL": "asset://8fb06f25bbe72ef042fd.ipa",
+          "size": 5482770,
+          "minOSVersion": "17.0"
+        },
+        {
           "buildVersion": "195",
           "date": "2026-11-14T05:28:59+00:00",
           "downloadURL": "asset://14ccdd80cd7fdc59865a.ipa",
@@ -155,13 +163,13 @@
       "subtitle": "",
       "versions": [
         {
-          "version": "5.11",
           "buildVersion": "1477",
           "date": "2026-11-20T16:53:04+00:00",
           "downloadURL": "asset://2391dc2f66531eac280d.ipa",
-          "size": 323303797,
+          "localizedDescription": "updated for version 5.11",
           "minOSVersion": "17.0",
-          "localizedDescription": "updated for version 5.11"
+          "size": 323303797,
+          "version": "5.11"
         },
         {
           "buildVersion": "1450",
