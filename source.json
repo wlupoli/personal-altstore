@@ -19,12 +19,12 @@
       "subtitle": "",
       "versions": [
         {
-          "version": "11.14",
           "buildVersion": "197",
           "date": "2026-12-03T06:17:00+00:00",
           "downloadURL": "https://github.com/wlupoli/personal-altstore/releases/download/altstore/8fb06f25bbe72ef042fd.ipa",
+          "minOSVersion": "17.0",
           "size": 5482770,
-          "minOSVersion": "17.0"
+          "version": "11.14"
         },
         {
           "buildVersion": "195",
@@ -122,6 +122,14 @@
       "name": "Portfolio Analyzer",
       "subtitle": "",
       "versions": [
+        {
+          "version": "1.0",
+          "buildVersion": "2026120401",
+          "date": "2026-12-04T07:11:56+00:00",
+          "downloadURL": "https://github.com/wlupoli/personal-altstore/releases/download/altstore/7f894ec405f84c2e64a6.ipa",
+          "size": 5321607,
+          "minOSVersion": "17.0"
+        },
         {
           "buildVersion": "2026103001",
           "date": "2026-11-12T18:56:14+00:00",
