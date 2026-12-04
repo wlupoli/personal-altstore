@@ -123,6 +123,14 @@
       "subtitle": "",
       "versions": [
         {
+          "version": "1.0",
+          "buildVersion": "2026120401",
+          "date": "2026-12-04T07:11:56+00:00",
+          "downloadURL": "asset://7f894ec405f84c2e64a6.ipa",
+          "size": 5321607,
+          "minOSVersion": "17.0"
+        },
+        {
           "buildVersion": "2026103001",
           "date": "2026-11-12T18:56:14+00:00",
           "downloadURL": "asset://fa58dcdaa81078eec9a4.ipa",
