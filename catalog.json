@@ -19,6 +19,15 @@
       "subtitle": "",
       "versions": [
         {
+          "version": "11.25",
+          "buildVersion": "198",
+          "date": "2026-12-15T05:10:10+00:00",
+          "downloadURL": "asset://3167269c7dd95429ab6f.ipa",
+          "size": 5674426,
+          "minOSVersion": "17.0",
+          "localizedDescription": "Photo uploads without a valid image identifier fail before publishing; PNG/WebP/JPEG content is handled by the existing normalized upload path.\n- Listing imports validate downloaded images, offer retry/remove, preserve event dates and debounce draft saves. Test a Hemmings listing and retry after an offline image failure.\n- Classic VIN lookup ignores cancelled/stale responses. Test changing VINs while a lookup is underway.\n- Safari extraction uses corrected VIN checksum transliteration while retaining international/unverified and classic-chassis fallbacks. Confirm the extractor remains listed in Safari on macOS.\n- URL-form import decoding preserves literal encoded plus signs while decoding form spaces correctly.\n- NY/DC source failures and incomplete list pagination now display errors/retry rather than silently presenting incomplete results as complete.\n- Clearing vehicle/profile fields sends the empty value and checks the returned data; a server refusal is surfaced.\n- CSV supports quoted commas, doubled quotes and embedded newlines. Try importing/exporting descriptions with these characters.\n- Analytics saves pagination progress, retains the previous complete cache after a partial scan, and rejects results after cancellation/account switching. Resume must not label a partial scan complete.\n- Followed-vehicle post polling uses its own short interval, retains multiple unseen posts, and reconciles follows/unfollows. External recall/DMV research remains on a daily interval. Notification taps open the vehicle. Existing list-rule definitions and matching logic are unchanged.\n- Map vehicle enrichment is deduplicated and limited to four concurrent lookups. Recent vehicles now feed the widget; account changes clear the shared recent list.\n- Release tooling no longer masks archive/export failures and verifies copied Mac artifacts."
+        },
+        {
           "buildVersion": "197",
           "date": "2026-12-03T06:17:00+00:00",
           "downloadURL": "asset://8fb06f25bbe72ef042fd.ipa",
@@ -123,12 +132,12 @@
       "subtitle": "",
       "versions": [
         {
-          "version": "1.0",
           "buildVersion": "2026120401",
           "date": "2026-12-04T07:11:56+00:00",
           "downloadURL": "asset://7f894ec405f84c2e64a6.ipa",
+          "minOSVersion": "17.0",
           "size": 5321607,
-          "minOSVersion": "17.0"
+          "version": "1.0"
         },
         {
           "buildVersion": "2026103001",
