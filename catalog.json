@@ -19,13 +19,22 @@
       "subtitle": "",
       "versions": [
         {
-          "version": "11.26",
+          "version": "11.27",
+          "buildVersion": "200",
+          "date": "2026-12-17T03:59:14+00:00",
+          "downloadURL": "asset://4d8227f6401dea6bc349.ipa",
+          "size": 5672194,
+          "minOSVersion": "17.0",
+          "localizedDescription": "Fixed UI stretching on vehicle detail page view"
+        },
+        {
           "buildVersion": "199",
           "date": "2026-12-15T05:23:21+00:00",
           "downloadURL": "asset://22480bdc511b11d6b330.ipa",
-          "size": 5666543,
+          "localizedDescription": "remove persistent bannner on iOS",
           "minOSVersion": "17.0",
-          "localizedDescription": "remove persistent bannner on iOS"
+          "size": 5666543,
+          "version": "11.26"
         },
         {
           "buildVersion": "198",
