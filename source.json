@@ -19,13 +19,22 @@
       "subtitle": "",
       "versions": [
         {
-          "version": "11.27",
+          "version": "11.32",
+          "buildVersion": "205",
+          "date": "2026-12-18T07:14:14+00:00",
+          "downloadURL": "https://github.com/wlupoli/personal-altstore/releases/download/altstore/4368322e7555d7ceb5da.ipa",
+          "size": 5781413,
+          "minOSVersion": "17.0",
+          "localizedDescription": "fixed Israeli plate lookup. Fixed GM vehicle list list add feature, fixed profile analytics timing out after running for a few minutes. "
+        },
+        {
           "buildVersion": "200",
           "date": "2026-12-17T03:59:14+00:00",
           "downloadURL": "https://github.com/wlupoli/personal-altstore/releases/download/altstore/4d8227f6401dea6bc349.ipa",
-          "size": 5672194,
+          "localizedDescription": "Fixed UI stretching on vehicle detail page view",
           "minOSVersion": "17.0",
-          "localizedDescription": "Fixed UI stretching on vehicle detail page view"
+          "size": 5672194,
+          "version": "11.27"
         },
         {
           "buildVersion": "199",
