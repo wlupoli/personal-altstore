@@ -19,13 +19,22 @@
       "subtitle": "",
       "versions": [
         {
-          "version": "11.32",
+          "version": "11.33",
+          "buildVersion": "206",
+          "date": "2026-12-21T07:02:02+00:00",
+          "downloadURL": "asset://7962f21b109b56fd4eed.ipa",
+          "size": 5781055,
+          "minOSVersion": "17.0",
+          "localizedDescription": "fixed main feed view"
+        },
+        {
           "buildVersion": "205",
           "date": "2026-12-18T07:14:14+00:00",
           "downloadURL": "asset://4368322e7555d7ceb5da.ipa",
-          "size": 5781413,
+          "localizedDescription": "fixed Israeli plate lookup. Fixed GM vehicle list list add feature, fixed profile analytics timing out after running for a few minutes. ",
           "minOSVersion": "17.0",
-          "localizedDescription": "fixed Israeli plate lookup. Fixed GM vehicle list list add feature, fixed profile analytics timing out after running for a few minutes. "
+          "size": 5781413,
+          "version": "11.32"
         },
         {
           "buildVersion": "200",
