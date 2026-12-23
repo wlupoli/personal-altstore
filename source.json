@@ -19,13 +19,22 @@
       "subtitle": "",
       "versions": [
         {
-          "version": "11.33",
+          "version": "11.44",
+          "buildVersion": "208",
+          "date": "2026-12-23T06:42:15+00:00",
+          "downloadURL": "https://github.com/wlupoli/personal-altstore/releases/download/altstore/6c8fb8464984c1ba748d.ipa",
+          "size": 5813932,
+          "minOSVersion": "17.0",
+          "localizedDescription": "Improved car color detection in lists. Improved list processing performance "
+        },
+        {
           "buildVersion": "206",
           "date": "2026-12-21T07:02:02+00:00",
           "downloadURL": "https://github.com/wlupoli/personal-altstore/releases/download/altstore/7962f21b109b56fd4eed.ipa",
-          "size": 5781055,
+          "localizedDescription": "fixed main feed view",
           "minOSVersion": "17.0",
-          "localizedDescription": "fixed main feed view"
+          "size": 5781055,
+          "version": "11.33"
         },
         {
           "buildVersion": "205",
