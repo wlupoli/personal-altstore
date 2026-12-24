@@ -19,6 +19,15 @@
       "subtitle": "",
       "versions": [
         {
+          "version": "13.65",
+          "buildVersion": "213",
+          "date": "2026-12-24T05:29:23+00:00",
+          "downloadURL": "https://github.com/wlupoli/personal-altstore/releases/download/altstore/32c65bf36497d5b7264e.ipa",
+          "size": 5989090,
+          "minOSVersion": "17.0",
+          "localizedDescription": "improved google drive sync and color learning dashboard"
+        },
+        {
           "version": "13.54",
           "buildVersion": "211",
           "date": "2026-12-24T04:43:11+00:00",
