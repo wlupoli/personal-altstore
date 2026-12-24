@@ -19,22 +19,31 @@
       "subtitle": "",
       "versions": [
         {
-          "version": "13.65",
+          "version": "14.05",
+          "buildVersion": "217",
+          "date": "2026-12-24T06:57:44+00:00",
+          "downloadURL": "https://github.com/wlupoli/personal-altstore/releases/download/altstore/1ec5c08faf50442f19bd.ipa",
+          "size": 6175425,
+          "minOSVersion": "17.0",
+          "localizedDescription": "Added the ability to have custom list attributes when importing vehicles from excel spreadsheet or CSV"
+        },
+        {
           "buildVersion": "213",
           "date": "2026-12-24T05:29:23+00:00",
           "downloadURL": "https://github.com/wlupoli/personal-altstore/releases/download/altstore/32c65bf36497d5b7264e.ipa",
-          "size": 5989090,
+          "localizedDescription": "improved google drive sync and color learning dashboard",
           "minOSVersion": "17.0",
-          "localizedDescription": "improved google drive sync and color learning dashboard"
+          "size": 5989090,
+          "version": "13.65"
         },
         {
-          "version": "13.54",
           "buildVersion": "211",
           "date": "2026-12-24T04:43:11+00:00",
           "downloadURL": "https://github.com/wlupoli/personal-altstore/releases/download/altstore/0b3da978e267758c2269.ipa",
-          "size": 5926300,
+          "localizedDescription": "Improved car color detection further",
           "minOSVersion": "17.0",
-          "localizedDescription": "Improved car color detection further"
+          "size": 5926300,
+          "version": "13.54"
         },
         {
           "buildVersion": "210",
