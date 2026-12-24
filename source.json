@@ -19,13 +19,22 @@
       "subtitle": "",
       "versions": [
         {
-          "version": "12.54",
+          "version": "13.54",
+          "buildVersion": "211",
+          "date": "2026-12-24T04:43:11+00:00",
+          "downloadURL": "https://github.com/wlupoli/personal-altstore/releases/download/altstore/0b3da978e267758c2269.ipa",
+          "size": 5926300,
+          "minOSVersion": "17.0",
+          "localizedDescription": "Improved car color detection further"
+        },
+        {
           "buildVersion": "210",
           "date": "2026-12-23T07:02:39+00:00",
           "downloadURL": "https://github.com/wlupoli/personal-altstore/releases/download/altstore/93ff0ec44587338b6078.ipa",
-          "size": 5894538,
+          "localizedDescription": "Improved color ML model with learning functionality and added purple to be a valid vehicle color",
           "minOSVersion": "17.0",
-          "localizedDescription": "Improved color ML model with learning functionality and added purple to be a valid vehicle color"
+          "size": 5894538,
+          "version": "12.54"
         },
         {
           "buildVersion": "208",
