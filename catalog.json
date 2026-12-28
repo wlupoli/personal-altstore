@@ -262,6 +262,15 @@
       "versions": [
         {
           "version": "5.12",
+          "buildVersion": "1490",
+          "date": "2026-12-28T02:38:55+00:00",
+          "downloadURL": "asset://462076eac22be0d6f1ea.ipa",
+          "size": 107222109,
+          "minOSVersion": "18.0",
+          "localizedDescription": "fix numerical plate appearance"
+        },
+        {
+          "version": "5.12",
           "buildVersion": "1489",
           "date": "2026-12-28T02:23:38+00:00",
           "downloadURL": "asset://4c2ac919d01a8d2ac488.ipa",
