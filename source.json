@@ -339,6 +339,15 @@
       "versions": [
         {
           "version": "5.0.17",
+          "buildVersion": "26.1210.1646",
+          "date": "2026-12-28T05:51:39+00:00",
+          "downloadURL": "https://github.com/wlupoli/personal-altstore/releases/download/altstore/c79cd69086ee5da18648.ipa",
+          "size": 43565886,
+          "minOSVersion": "18.0",
+          "localizedDescription": "bug fixes and improvements"
+        },
+        {
+          "version": "5.0.17",
           "buildVersion": "26.1210.1645",
           "date": "2026-12-28T05:28:50+00:00",
           "downloadURL": "https://github.com/wlupoli/personal-altstore/releases/download/altstore/6be5c1a076757c33be5f.ipa",
