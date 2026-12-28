@@ -329,6 +329,42 @@
           "version": "1.0"
         }
       ]
+    },
+    {
+      "name": "Flickr",
+      "bundleIdentifier": "com.yahoo.flickr",
+      "developerName": "wlupoil",
+      "localizedDescription": "Flickr with unrestricted photo download capabilities ",
+      "iconURL": "https://github.com/wlupoli/personal-altstore/releases/download/altstore/5127f918418a651078a1.png",
+      "versions": [
+        {
+          "version": "5.0.17",
+          "buildVersion": "26.1210.1645",
+          "date": "2026-12-28T05:28:50+00:00",
+          "downloadURL": "https://github.com/wlupoli/personal-altstore/releases/download/altstore/6be5c1a076757c33be5f.ipa",
+          "size": 43568161,
+          "minOSVersion": "18.0",
+          "localizedDescription": "fixing device layout for the UI"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [
+          "application-identifier",
+          "aps-environment",
+          "com.apple.developer.associated-domains",
+          "com.apple.developer.team-identifier",
+          "com.apple.security.application-groups",
+          "keychain-access-groups"
+        ],
+        "privacy": {
+          "NSCameraUsageDescription": "We'll need to access your camera to take pictures.",
+          "NSLocationWhenInUseUsageDescription": "Photos and videos will be tagged with the location where they are taken.",
+          "NSMicrophoneUsageDescription": "Flickr needs access to your microphone to record audio.",
+          "NSPhotoLibraryAddUsageDescription": "Save the photo you are viewing to your photo library.",
+          "NSPhotoLibraryUsageDescription": "Photos and videos will be accessed for uploading."
+        }
+      },
+      "subtitle": ""
     }
   ],
   "description": "Apps for my own devices.",
