@@ -67,9 +67,17 @@
     "sha256": "502acd176dbf812a29ffc5a16cea69fe3bdc1ceea951118ce7ee9147b5ae33b9",
     "size": 18421
   },
+  "5127f918418a651078a1.png": {
+    "sha256": "5127f918418a651078a1e01b84d614f0c58e4b68672249dae19e300d65f0ebb5",
+    "size": 2494
+  },
   "637d075e0fdd0b412abb.ipa": {
     "sha256": "637d075e0fdd0b412abbc7e0aff3741f3ad6dbcd77d901a65569e32728ebda39",
     "size": 323267462
+  },
+  "6be5c1a076757c33be5f.ipa": {
+    "sha256": "6be5c1a076757c33be5fa3f34c66ecc13de7ec6f3e83d18c2cd138733f7f7796",
+    "size": 43568161
   },
   "6c8fb8464984c1ba748d.ipa": {
     "sha256": "6c8fb8464984c1ba748d0bd53f025c04f854c86ecdcb6ff8b9b8f8ac91070d84",
