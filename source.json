@@ -19,13 +19,13 @@
       "subtitle": "",
       "versions": [
         {
-          "version": "14.05",
           "buildVersion": "217",
           "date": "2026-12-24T06:57:44+00:00",
           "downloadURL": "https://github.com/wlupoli/personal-altstore/releases/download/altstore/1ec5c08faf50442f19bd.ipa",
-          "size": 6175425,
+          "localizedDescription": "Added the ability to have custom list attributes when importing vehicles from excel spreadsheet or CSV",
           "minOSVersion": "17.0",
-          "localizedDescription": "Added the ability to have custom list attributes when importing vehicles from excel spreadsheet or CSV"
+          "size": 6175425,
+          "version": "14.05"
         },
         {
           "buildVersion": "213",
@@ -260,6 +260,15 @@
       "name": "Car Care",
       "subtitle": "",
       "versions": [
+        {
+          "version": "5.12",
+          "buildVersion": "1489",
+          "date": "2026-12-28T02:23:38+00:00",
+          "downloadURL": "https://github.com/wlupoli/personal-altstore/releases/download/altstore/4c2ac919d01a8d2ac488.ipa",
+          "size": 156553371,
+          "minOSVersion": "18.0",
+          "localizedDescription": "updated to latest official release"
+        },
         {
           "buildVersion": "1477",
           "date": "2026-11-20T16:53:04+00:00",
