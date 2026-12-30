@@ -2,7 +2,12 @@
   "apps": [
     {
       "appPermissions": {
-        "entitlements": [],
+        "entitlements": [
+          "application-identifier",
+          "com.apple.developer.team-identifier",
+          "com.apple.security.application-groups",
+          "get-task-allow"
+        ],
         "privacy": {
           "NSCameraUsageDescription": "Used to scan license plates and vehicle identification numbers.",
           "NSLocationAlwaysUsageDescription": "Used to show vehicles near your location on the map.",
@@ -18,6 +23,15 @@
       "name": "VinWiki",
       "subtitle": "",
       "versions": [
+        {
+          "version": "14.06",
+          "buildVersion": "218",
+          "date": "2026-12-30T06:10:05+00:00",
+          "downloadURL": "https://github.com/wlupoli/personal-altstore/releases/download/altstore/78c231331beaf57e49b6.ipa",
+          "size": 6277108,
+          "minOSVersion": "17.0",
+          "localizedDescription": "Updated keychain login entitlements"
+        },
         {
           "buildVersion": "217",
           "date": "2026-12-24T06:57:44+00:00",
@@ -261,22 +275,22 @@
       "subtitle": "",
       "versions": [
         {
-          "version": "5.12",
           "buildVersion": "1490",
           "date": "2026-12-28T02:38:55+00:00",
           "downloadURL": "https://github.com/wlupoli/personal-altstore/releases/download/altstore/462076eac22be0d6f1ea.ipa",
-          "size": 107222109,
+          "localizedDescription": "fix numerical plate appearance",
           "minOSVersion": "18.0",
-          "localizedDescription": "fix numerical plate appearance"
+          "size": 107222109,
+          "version": "5.12"
         },
         {
-          "version": "5.12",
           "buildVersion": "1489",
           "date": "2026-12-28T02:23:38+00:00",
           "downloadURL": "https://github.com/wlupoli/personal-altstore/releases/download/altstore/4c2ac919d01a8d2ac488.ipa",
-          "size": 156553371,
+          "localizedDescription": "updated to latest official release",
           "minOSVersion": "18.0",
-          "localizedDescription": "updated to latest official release"
+          "size": 156553371,
+          "version": "5.12"
         },
         {
           "buildVersion": "1477",
@@ -331,39 +345,6 @@
       ]
     },
     {
-      "name": "Flickr",
-      "bundleIdentifier": "com.yahoo.flickr",
-      "developerName": "wlupoil",
-      "localizedDescription": "Flickr with unrestricted photo download capabilities ",
-      "iconURL": "https://github.com/wlupoli/personal-altstore/releases/download/altstore/5127f918418a651078a1.png",
-      "versions": [
-        {
-          "version": "5.0.17",
-          "buildVersion": "26.1210.1647",
-          "date": "2026-12-28T06:15:33+00:00",
-          "downloadURL": "https://github.com/wlupoli/personal-altstore/releases/download/altstore/6c445a3cddd98fd247c0.ipa",
-          "size": 43566802,
-          "minOSVersion": "18.0"
-        },
-        {
-          "version": "5.0.17",
-          "buildVersion": "26.1210.1646",
-          "date": "2026-12-28T05:51:39+00:00",
-          "downloadURL": "https://github.com/wlupoli/personal-altstore/releases/download/altstore/c79cd69086ee5da18648.ipa",
-          "size": 43565886,
-          "minOSVersion": "18.0",
-          "localizedDescription": "bug fixes and improvements"
-        },
-        {
-          "version": "5.0.17",
-          "buildVersion": "26.1210.1645",
-          "date": "2026-12-28T05:28:50+00:00",
-          "downloadURL": "https://github.com/wlupoli/personal-altstore/releases/download/altstore/6be5c1a076757c33be5f.ipa",
-          "size": 43568161,
-          "minOSVersion": "18.0",
-          "localizedDescription": "fixing device layout for the UI"
-        }
-      ],
       "appPermissions": {
         "entitlements": [
           "application-identifier",
@@ -381,7 +362,40 @@
           "NSPhotoLibraryUsageDescription": "Photos and videos will be accessed for uploading."
         }
       },
-      "subtitle": ""
+      "bundleIdentifier": "com.yahoo.flickr",
+      "developerName": "wlupoil",
+      "iconURL": "https://github.com/wlupoli/personal-altstore/releases/download/altstore/5127f918418a651078a1.png",
+      "localizedDescription": "Flickr with unrestricted photo download capabilities ",
+      "name": "Flickr",
+      "subtitle": "",
+      "versions": [
+        {
+          "buildVersion": "26.1210.1647",
+          "date": "2026-12-28T06:15:33+00:00",
+          "downloadURL": "https://github.com/wlupoli/personal-altstore/releases/download/altstore/6c445a3cddd98fd247c0.ipa",
+          "minOSVersion": "18.0",
+          "size": 43566802,
+          "version": "5.0.17"
+        },
+        {
+          "buildVersion": "26.1210.1646",
+          "date": "2026-12-28T05:51:39+00:00",
+          "downloadURL": "https://github.com/wlupoli/personal-altstore/releases/download/altstore/c79cd69086ee5da18648.ipa",
+          "localizedDescription": "bug fixes and improvements",
+          "minOSVersion": "18.0",
+          "size": 43565886,
+          "version": "5.0.17"
+        },
+        {
+          "buildVersion": "26.1210.1645",
+          "date": "2026-12-28T05:28:50+00:00",
+          "downloadURL": "https://github.com/wlupoli/personal-altstore/releases/download/altstore/6be5c1a076757c33be5f.ipa",
+          "localizedDescription": "fixing device layout for the UI",
+          "minOSVersion": "18.0",
+          "size": 43568161,
+          "version": "5.0.17"
+        }
+      ]
     }
   ],
   "description": "Apps for my own devices.",
